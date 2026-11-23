@@ -3,6 +3,10 @@
 .ai-team.sync-tmp.*/
 CLAUDE.md.bak.*
 .claude/settings.json.bak.*
+# AI-ENGINEERING-TEAM governance files kept local-only for this repo (not pushed to GitHub)
+.claude/
+CLAUDE.md
+AGENTS.md
 # AI-ENGINEERING-TEAM: common secret files (added by sync-to-project.sh)
 .env
 .env.local
